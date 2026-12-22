@@ -595,20 +595,20 @@ See the [LICENSE](LICENSE) file or the [PolyForm Noncommercial License 1.0.0](ht
 
 ## Author
 
-**Syed Zakria Ibrahim**
+**Syed Zakria Ibrahim**<br>
 *Software Engineer | Embedded Systems & Digital Design*
 
-**Experience**
+**Experience**<br>
 *3+ Years of Professional Engineering Experience*
 
-**Technical Expertise**
+**Technical Expertise**<br>
 *Embedded Systems | Firmware Development | System-on-Chip (SoC) Architecture & Design | Linux Kernel & Device Driver Development | FPGA & RTL Design | Computer Networking | Hardware–Software Co-Design & Integration*
 
-**Education**
+**Education**<br>
 *B.Sc. in Electrical Engineering, University of Engineering and Technology (UET), Lahore - 2023*
 
-**GitHub:** [zakriax](https://github.com/zakriax)
-**LinkedIn:** [Syed Zakria Ibrahim](https://www.linkedin.com/in/syed-zakria-ibrahim-b36b42195/)
+**GitHub:** [zakriax](https://github.com/zakriax)<br>
+**LinkedIn:** [Syed Zakria Ibrahim](https://www.linkedin.com/in/syed-zakria-ibrahim-b36b42195/)<br>
 **Email:** [zakria.ibrahim.official@gmail.com](mailto:zakria.ibrahim.official@gmail.com)
 
 ---
