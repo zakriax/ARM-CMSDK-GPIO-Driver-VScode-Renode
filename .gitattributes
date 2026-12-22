@@ -1,0 +1,14 @@
+* text=auto
+
+*.c       text eol=lf
+*.h       text eol=lf
+*.s       text eol=lf
+*.ld      text eol=lf
+*.py      text eol=lf
+*.repl    text eol=lf
+*.ps1     text eol=crlf
+*.md      text eol=lf
+*.json    text eol=lf
+Makefile  text eol=lf
+LICENSE   text eol=lf
+.gitignore text eol=lf

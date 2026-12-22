@@ -1,0 +1,20 @@
+ // CMSDK GPIO Virtual Platform
+ // ARM Cortex-M4F | Renode
+
+flash: Memory.MappedMemory @ sysbus 0x00000000
+    size: 0x00100000
+
+sram: Memory.MappedMemory @ sysbus 0x20000000
+    size: 0x00020000
+
+cpu: CPU.CortexM @ sysbus
+    cpuType: "cortex-m4f"
+    nvic: nvic
+
+nvic: IRQControllers.NVIC @ sysbus 0xE000E000
+    -> cpu@0
+
+gpio: Python.PythonPeripheral @ sysbus 0x40010000
+    size: 0x1000
+    initable: true
+    filename: "cmsdk_gpio.py"
