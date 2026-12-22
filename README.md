@@ -340,7 +340,7 @@ The build directory also contains generated object files, dependency files, and 
 | `make` | Builds all firmware outputs. |
 | `make all` | Builds all firmware outputs. |
 | `make firmware` | Builds the firmware. |
-| `make elf` | Generates the ELF image. |
+| `make elf` | Displays ELF sections and memory layout. |
 | `make bin` | Generates the binary image. |
 | `make hex` | Generates the Intel HEX image. |
 | `make size` | Displays firmware memory usage. |
